@@ -1,4 +1,4 @@
-# Hi, I'm Younis 👋
+# Hi, I'm Younis
 
 Statistics graduate from Cairo University, working in SQL, Python and Power BI. I clean data, build dashboards and report what the numbers say.
 
