@@ -1,32 +1,42 @@
 # Hi, I'm Younis
 
+
 Statistics graduate from Cairo University, working in SQL, Python and Power BI. I clean data, build dashboards and report what the numbers say.
+
 
 ## About me
 - BSc in Statistics, Cairo University (2026), minor in Social Science Computing
 - Graduation project: unemployment duration among Egyptian graduates, using the 2024 Egypt Labor Force Survey
 - Currently deepening Power BI and pandas, and looking for junior data analyst roles in Cairo
 
+
 ## Skills
+
 
 **Programming & databases**
 SQL · Python (Pandas) · R
 
+
 **BI & visualization**
 Power BI (DAX) · Tableau · Dashboards · KPI reporting
+
 
 **Analytics**
 Data cleaning & preparation (ETL) · Statistical analysis · Regression & quantile regression · Cluster analysis · Data collection & interpretation
 
+
 **Office**
 Excel (advanced formulas, pivot tables) · Word · PowerPoint
 
+
 ## Projects
+- [Netflix Titles Dashboard](https://github.com/Younisawy/Netflix_Dashboard): Analyzed 8,807 Netflix titles using SQL in MySQL and built an interactive dashboard in Power BI. The repository includes a downloadable Excel workbook with data cleaning, formulas, and a PivotTable.
 - [Egypt Graduate Unemployment](https://github.com/Younisawy/Egypt-Graduate-Unemployment) — what makes the wait for a first job longer for some graduates than others. 2024 Egypt Labor Force Survey, OLS diagnostics, median quantile regression and cluster analysis in R.
-- [Netflix Titles Dashboard](https://github.com/Younisawy/Netflix_Dashboard): Analyzed 8,807 Netflix titles using SQL in MySQL and built an interactive dashboard in Power BI.
+
 
 ## Contact
 - Email: younismohammed29@gmail.com
 - LinkedIn: https://www.linkedin.com/in/younismohamed
 - Instagram: https://www.instagram.com/younisawy
 - Facebook: https://www.facebook.com/younis.mohamed.351
+
