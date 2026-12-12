@@ -23,6 +23,7 @@ Excel (advanced formulas, pivot tables) · Word · PowerPoint
 
 ## Projects
 - [Egypt Graduate Unemployment](https://github.com/Younisawy/Egypt-Graduate-Unemployment) — what makes the wait for a first job longer for some graduates than others. 2024 Egypt Labor Force Survey, OLS diagnostics, median quantile regression and cluster analysis in R.
+- [Netflix Titles Dashboard](https://github.com/Younisawy/Netflix_Dashboard): Analyzed 8,807 Netflix titles using SQL in MySQL and built an interactive dashboard in Power BI.
 
 ## Contact
 - Email: younismohammed29@gmail.com
