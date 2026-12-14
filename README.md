@@ -32,6 +32,7 @@ Excel (advanced formulas, pivot tables) · Word · PowerPoint
 ## Projects
 - [Netflix Titles Dashboard](https://github.com/Younisawy/Netflix_Dashboard): Analyzed 8,807 Netflix titles using SQL in MySQL and built an interactive dashboard in Power BI. The repository includes a downloadable Excel workbook with data cleaning, formulas, and a PivotTable.
 - [Egypt Graduate Unemployment](https://github.com/Younisawy/Egypt-Graduate-Unemployment) — what makes the wait for a first job longer for some graduates than others. 2024 Egypt Labor Force Survey, OLS diagnostics, median quantile regression and cluster analysis in R.
+- [House Price Analysis and Prediction](https://github.com/Younisawy/house-price-analysis) — what drives the price of 1,000 houses: a multiple linear regression with diagnostic checks, compared against a decision tree, in Python and R.
 
 
 ## Contact
@@ -39,4 +40,3 @@ Excel (advanced formulas, pivot tables) · Word · PowerPoint
 - LinkedIn: https://www.linkedin.com/in/younismohamed
 - Instagram: https://www.instagram.com/younisawy
 - Facebook: https://www.facebook.com/younis.mohamed.351
-
