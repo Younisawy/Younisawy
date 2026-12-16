@@ -1,7 +1,7 @@
 # Hi, I'm Younis
 
 
-Statistics graduate from Cairo University, working in SQL, R, Python, Tableau and Power BI. I clean data, build dashboards and report what the numbers say.
+Statistics graduate from Cairo University, working in SQL, R, Python, Excel, Tableau and Power BI. I clean data, build dashboards and report what the numbers say.
 
 
 ## About me
