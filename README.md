@@ -6,8 +6,9 @@ Statistics graduate from Cairo University, working in SQL, R, Python, Excel, Tab
 
 ## About me
 - BSc in Statistics, Cairo University (2026), minor in Social Science Computing
-- Graduation project: unemployment duration among Egyptian graduates, using the 2024 Egypt Labor Force Survey
-- Currently deepening Power BI and pandas, and looking for junior data analyst roles in Cairo
+- Four end-to-end data projects: online retail transactions in Python, Tableau and Power BI; the Netflix catalogue in Excel, MySQL and Power BI; graduate unemployment in R; house prices in Python and R
+- Internships at IDSC (data resources management) and AAIB (retail credit risk), plus banking operations training at QNB, ABK and CIB
+- Comfortable across SQL, Python (pandas), R, Power BI (DAX, Power Query), Tableau and Excel, and now looking for junior data analyst roles in Cairo
 
 
 ## Skills
