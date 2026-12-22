@@ -23,7 +23,7 @@ Power BI (DAX, Power Query) · Tableau · Dashboards · KPI reporting
 
 
 **Analytics**
-Data cleaning & preparation (ETL) · Statistical analysis · Regression & quantile regression · Cluster analysis · Data collection & interpretation · MICE
+Data cleaning & preparation (ETL) · Statistical analysis · Regression & quantile regression · Cluster analysis · Data collection & interpretation · Missing data imputation (MICE)
 
 
 **Office**
