@@ -18,7 +18,7 @@ SQL · Python (Pandas) · R
 
 
 **BI & visualization**
-Power BI (DAX) · Tableau · Dashboards · KPI reporting
+Power BI (DAX, Power Query) · Tableau · Dashboards · KPI reporting
 
 
 **Analytics**
