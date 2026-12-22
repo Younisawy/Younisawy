@@ -15,7 +15,7 @@ Statistics graduate from Cairo University, working in SQL, R, Python, Excel, Tab
 
 
 **Programming & databases**
-SQL · Python (Pandas) · R
+SQL (MySQL) · Python (Pandas, statsmodels, scikit-learn) · R · Jupyter Notebook
 
 
 **BI & visualization**
@@ -23,7 +23,7 @@ Power BI (DAX, Power Query) · Tableau · Dashboards · KPI reporting
 
 
 **Analytics**
-Data cleaning & preparation (ETL) · Statistical analysis · Regression & quantile regression · Cluster analysis · Data collection & interpretation
+Data cleaning & preparation (ETL) · Statistical analysis · Regression & quantile regression · Cluster analysis · Data collection & interpretation · MICE
 
 
 **Office**
