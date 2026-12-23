@@ -37,7 +37,7 @@ Excel (advanced formulas, pivot tables) · Word · PowerPoint
 - [House Price Analysis and Prediction](https://github.com/Younisawy/house-price-analysis) — what drives the price of 1,000 houses: a multiple linear regression with diagnostic checks, compared against a decision tree, in Python and R.
 
 
-## Contact
+## Connect
 - Email: younismohammed29@gmail.com
 - LinkedIn: https://www.linkedin.com/in/younismohamed
 - Instagram: https://www.instagram.com/younisawy
